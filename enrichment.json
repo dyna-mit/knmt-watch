@@ -15544,5 +15544,29 @@
    }
   ],
   "enriched_at": "2026-11-26T15:31:04Z"
+ },
+ "poorter tandartsen|zoetermeer": {
+  "practice": "Poorter Tandartsen",
+  "city": "Zoetermeer",
+  "website": "https://www.poortertandartsen.nl",
+  "website_title": "Tandarts Zoetermeer: alle tandheelkundige zorg onder één dak",
+  "description": "Poorter Tandarts Zoetermeer; tandartsen en mondhygiëniste gespecialiseerd in algemene tandheelkunde, mondhygiëne, tanden bleken, facings, kronen en bruggen.",
+  "kvk": null,
+  "kvk_url": null,
+  "emails": [
+   "info@poortertandartsen.nl",
+   "internetfraude@infomedics.nl"
+  ],
+  "practice_photo": "https://www.poortertandartsen.nl/wp-content/uploads/2014/03/icoon_team_wit_tur_100px_nw.png",
+  "rating": null,
+  "reviews": null,
+  "zorgkaart_url": null,
+  "opening_hours": null,
+  "has_weekend": false,
+  "has_evening": false,
+  "latest_close": null,
+  "team": [],
+  "big_checks": [],
+  "enriched_at": "2026-12-04T06:08:07Z"
  }
 }

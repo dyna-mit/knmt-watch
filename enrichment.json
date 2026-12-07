@@ -15568,5 +15568,28 @@
   "team": [],
   "big_checks": [],
   "enriched_at": "2026-12-04T06:08:07Z"
+ },
+ "centrum voor mondzorg tanthof|delft": {
+  "practice": "Centrum Voor Mondzorg Tanthof",
+  "city": "Delft",
+  "website": "https://www.mondzorgtanthof.nl",
+  "website_title": "Centrum voor Mondzorg Tanthof - uw tandarts in Delft",
+  "description": "Op zoek naar een tandarts in Delft? De moderne behandeltechnieken en tandartsen van Centrum voor Mondzorg Tanthof helpen bij vullingen, gebitsprotheses en meer.",
+  "kvk": null,
+  "kvk_url": null,
+  "emails": [
+   "info@mondzorgtanthof.nl"
+  ],
+  "practice_photo": "https://www.mondzorgtanthof.nl",
+  "rating": null,
+  "reviews": null,
+  "zorgkaart_url": null,
+  "opening_hours": "Ma 07:30-17:00, Di 07:30-17:00, Wo 07:30-17:00",
+  "has_weekend": false,
+  "has_evening": false,
+  "latest_close": "17:00",
+  "team": [],
+  "big_checks": [],
+  "enriched_at": "2026-12-07T17:16:55Z"
  }
 }
